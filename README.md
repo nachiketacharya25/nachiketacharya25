@@ -15,9 +15,9 @@ I'm a student developer from Vadodara, India. I build AI agents, fintech tools, 
 | **[BharatFin RAG](https://github.com/nachiketacharya25/bharatfin-rag)** | Research assistant for NSE/BSE companies. It grades its own evidence, rewrites weak queries and answers with citations. | Python, Gemini, FastAPI, Streamlit |
 | **[Meridian](https://github.com/nachiketacharya25/wealth-app)** | An India-first wealth dashboard: net worth, investments, UPI and bank transactions, spending analytics. | Next.js, TypeScript |
 | **[JEE Help Desk](https://github.com/nachiketacharya25/jee-help-desk)** | A RAG chatbot for JEE aspirants, with marks-to-rank estimates and JoSAA college predictions. | Python, Gemini, FastAPI |
-| **[The Fourth Boon](https://github.com/nachiketacharya25/the-fourth-boon-web)** | A first-person puzzle game built on real thermodynamics, framed by the Katha Upanishad. | three.js, JavaScript |
+| **[The Fourth Boon](https://github.com/nachiketacharya25/the-fourth-boon-web)** | A first-person puzzle game built on real thermodynamics, framed by the Katha Upanishad. [▶ Play](https://nachiketacharya25.github.io/the-fourth-boon-web/) | three.js, JavaScript |
 | **[Traction Racing](https://github.com/nachiketacharya25/traction-racing)** | 3D hypercar racing in the browser with custom vehicle physics and 7 AI rivals. | three.js, Vite |
-| **[PARALLAX](https://github.com/nachiketacharya25/parallax)** | A retro top-down portal puzzle game with 12 handcrafted chambers. | JavaScript, Canvas |
+| **[PARALLAX](https://github.com/nachiketacharya25/parallax)** | A retro top-down portal puzzle game with 12 handcrafted chambers. [▶ Play](https://nachiketacharya25.github.io/parallax/) | JavaScript, Canvas |
 
 **Client work:** websites for [Basundi](https://github.com/nachiketacharya25/basundi-website) (a Gujarati thali restaurant) and [The Dairy-Free Kitchen](https://github.com/nachiketacharya25/dairy-free-kitchen-website) (a vegan restaurant), and [Dhruti](https://github.com/nachiketacharya25/dhruti-website), my studio for websites, AI automation and algo trading.
 
