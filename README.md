@@ -19,7 +19,7 @@ I'm a student developer from Vadodara, India. I build AI agents, fintech tools, 
 | **[Traction Racing](https://github.com/nachiketacharya25/traction-racing)** | 3D hypercar racing in the browser with custom vehicle physics and 7 AI rivals. | three.js, Vite |
 | **[PARALLAX](https://github.com/nachiketacharya25/parallax)** | A retro top-down portal puzzle game with 12 handcrafted chambers. [▶ Play](https://nachiketacharya25.github.io/parallax/) | JavaScript, Canvas |
 
-**Client work:** websites for [Basundi](https://github.com/nachiketacharya25/basundi-website) (a Gujarati thali restaurant) and [The Dairy-Free Kitchen](https://github.com/nachiketacharya25/dairy-free-kitchen-website) (a vegan restaurant), and [Dhruti](https://github.com/nachiketacharya25/dhruti-website), my studio for websites, AI automation and algo trading.
+**Client work:** [Dhruti](https://github.com/nachiketacharya25/dhruti-website), my studio for websites, AI automation and algo trading.
 
 ## Tech I use
 
